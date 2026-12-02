@@ -1,0 +1,24 @@
+[
+  {
+    "key": "seadoo-rxpx-300-gh836",
+    "asset": {
+      "kind": "jetski", "name": "Sea-Doo RXP-X 300", "make": "Sea-Doo", "model": "RXP-X 300", "year": 2018, "colour": "Grey / red",
+      "rego": "GH836", "rego_state": "WA", "ident": "CA-YDV01300J718", "meter": "hours", "meter_value": 95, "kept_at": "Storage locker",
+      "notes": "Year from the HIN (2018 model, built Oct 2017)."
+    },
+    "dues": {
+      "service": { "due_meter": 105, "provider": "Mandurah Jetskis", "phone": "0422 603 152",
+        "notes": "From the glove-box sticker: next service at 105 hrs. The date on the sticker is unreadable." }
+    },
+    "logs": [ { "kind": "reading", "date": "2026-12-02", "meter": 95, "notes": "Dash photo at the storage locker" } ]
+  },
+  {
+    "key": "seadoo-230-gk722",
+    "asset": {
+      "kind": "jetski", "name": "Sea-Doo 230", "make": "Sea-Doo", "model": "230", "year": 2019, "colour": "Blue / black",
+      "rego": "GK722", "rego_state": "WA", "ident": "CA-YDV37670H819", "meter": "hours", "meter_value": 100, "kept_at": "Storage locker",
+      "notes": "Model to confirm (GTR, RXT or GTX 230). Year from the HIN (2019 model, built Aug 2018)."
+    },
+    "logs": [ { "kind": "reading", "date": "2026-12-02", "meter": 100, "notes": "Dash photo at the storage locker" } ]
+  }
+]
