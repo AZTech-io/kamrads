@@ -42,3 +42,20 @@ test('once only, even after a delete; something already typed in is left alone',
   g.deleteAsset('aaron', tinny.id);
   assert.deepEqual(runImports(dir).map(d => d.key), [], 'deleted stays deleted; the bad one keeps failing quietly');
 });
+
+test('an update changes one already there, once; waits if it is not there yet', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gupd-'));
+  fs.writeFileSync(path.join(dir, 'u.json'), JSON.stringify([
+    { key: 'batt', update: { rego: 'ZZ 999' }, asset: { kept_at: 'Shed' }, dues: { battery: { notes: 'Predator, on a CTEK' }, tyres: { due_date: '2027-01-31' } } },
+  ]));
+  assert.deepEqual(runImports(dir), [], 'not there yet');
+  const id = g.createAsset('matthew', { kind: 'jetski', name: 'Yellow', rego: 'ZZ999' });
+  const done = runImports(dir);
+  assert.deepEqual(done.map(d => [d.key, d.updated]), [['u.json:batt', true]]);
+  const a = g.assetView('aaron', id);
+  assert.equal(a.keptAt, 'Shed'); assert.equal(a.owner, 'matthew', 'stays with its owner');
+  assert.equal(a.dues.find(d => d.kind === 'battery').notes, 'Predator, on a CTEK');
+  assert.equal(a.dues.find(d => d.kind === 'tyres').dueDate, '2027-01-31');
+  g.updateDue('aaron', a.dues.find(d => d.kind === 'battery').id, { notes: 'changed on the page' });
+  assert.deepEqual(runImports(dir), [], 'once only: a later edit on the page stands');
+});
