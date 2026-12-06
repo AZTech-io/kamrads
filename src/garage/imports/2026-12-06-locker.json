@@ -1,0 +1,26 @@
+[
+  {
+    "key": "yamaha-gp1300r",
+    "asset": {
+      "kind": "jetski", "name": "Yamaha GP1300R", "make": "Yamaha", "model": "GP1300R", "colour": "White / yellow",
+      "meter": "hours", "kept_at": "Storage locker",
+      "notes": "Rego not in the photos yet. Dealer sticker: Jet Power Boat Shop, 9345 3232."
+    }
+  },
+  {
+    "key": "seadoo-gti-le-rfi-bw624",
+    "asset": {
+      "kind": "jetski", "name": "Sea-Doo GTI LE RFI", "make": "Sea-Doo", "model": "GTI LE RFI", "colour": "Gold / white",
+      "rego": "BW624", "rego_state": "WA", "meter": "hours", "kept_at": "Storage locker",
+      "notes": "Dealer sticker: Sea-Doo Sport and Leisure, 9277 2844."
+    }
+  },
+  {
+    "key": "seadoo-dk526",
+    "asset": {
+      "kind": "jetski", "name": "Sea-Doo (yellow / blue)", "make": "Sea-Doo", "colour": "Yellow / blue",
+      "rego": "DK526", "rego_state": "WA", "meter": "hours", "kept_at": "Storage locker",
+      "notes": "Model to confirm. Has a closed-loop cooling sticker."
+    }
+  }
+]
