@@ -1,0 +1,9 @@
+[
+  {
+    "key": "dk526-battery",
+    "update": { "rego": "DK526" },
+    "dues": {
+      "battery": { "notes": "Predator battery, kept on a CTEK charger in the storage locker. Date fitted not known." }
+    }
+  }
+]
